@@ -1,0 +1,410 @@
+/* ===== VIETNAM CONNECTION PAGE ===== */
+$primary-blue: #1976d2;
+$secondary-blue: #42a5f5;
+$accent-green: #4caf50;
+$hero-bg: #1a237e;
+$hero-sep: #283593;
+$muted: #a9b0b6;
+$text-dark: #1e1f21;
+$text-mid: #484848;
+$success-color: #4caf50;
+$warning-color: #ff9800;
+$error-color: #f44336;
+$vietnam-red: #da251d;
+
+.vietnam-connection-page {
+    .hero-section {
+        position: relative;
+        color: #fff;
+        padding: 80px 0;
+        text-align: center;
+        overflow: hidden;
+
+        .hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 1;
+
+            .hero-image {
+                position: relative;
+                width: 100%;
+                height: 100%;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+
+                .hero-overlay {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: linear-gradient(135deg, rgba(26, 35, 126, 0.8) 0%, rgba(40, 53, 147, 0.8) 100%);
+                }
+            }
+
+            .floating-elements {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                pointer-events: none;
+
+                .floating-icon {
+                    position: absolute;
+                    font-size: 52px;
+                    color: rgba(255, 255, 255, 0.3);
+                    animation: float 6s ease-in-out infinite;
+
+                    &.floating-1 {
+                        top: 20%;
+                        left: 10%;
+                        animation-delay: 0s;
+                    }
+
+                    &.floating-2 {
+                        top: 30%;
+                        right: 15%;
+                        animation-delay: 2s;
+                    }
+
+                    &.floating-3 {
+                        bottom: 30%;
+                        left: 20%;
+                        animation-delay: 4s;
+                    }
+
+                    &.floating-4 {
+                        bottom: 20%;
+                        right: 10%;
+                        animation-delay: 1s;
+                    }
+                }
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+
+            .hero-title {
+                color: #fff;
+                font-size: 52px;
+                font-weight: 700;
+                margin-bottom: 24px;
+                line-height: 1.2;
+                text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            }
+
+            .hero-description {
+                color: #e3f2fd;
+                font-size: 22px;
+                line-height: 1.6;
+                max-width: 800px;
+                margin: 0 auto;
+                text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+            }
+        }
+    }
+
+    .vietnam-context-section,
+    .marx-lenin-application-section,
+    .specific-solutions-section {
+        padding: 80px 0;
+        background: #f8f9fa;
+
+        .section-title {
+            text-align: center;
+            color: $text-dark;
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .section-intro {
+            text-align: center;
+            color: $text-mid;
+            font-size: 22px;
+            max-width: 800px;
+            margin: 0 auto 48px;
+            line-height: 1.6;
+        }
+    }
+
+    .context-card,
+    .application-card,
+    .solution-card {
+        height: 100%;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        overflow: hidden;
+
+        .context-image,
+        .application-image,
+        .solution-image {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.3s ease;
+            }
+
+            .image-overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: linear-gradient(135deg, rgba(25, 118, 210, 0.8), rgba(66, 165, 245, 0.8));
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                opacity: 0;
+                transition: opacity 0.3s ease;
+
+                .overlay-icon {
+                    font-size: 52px;
+                    color: white;
+                    animation: pulse 2s infinite;
+                }
+            }
+        }
+
+        &:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+
+            .context-image,
+            .application-image,
+            .solution-image {
+                img {
+                    transform: scale(1.05);
+                }
+
+                .image-overlay {
+                    opacity: 1;
+                }
+            }
+        }
+
+        .context-icon {
+            font-size: 52px;
+            color: $primary-blue;
+            margin-bottom: 16px;
+            display: block;
+        }
+
+        .context-details {
+
+            .impacts-section,
+            .policies-section,
+            .achievements-section,
+            .challenges-section {
+                margin-top: 16px;
+
+                ul {
+                    list-style: none;
+                    padding: 0;
+                    margin: 0;
+
+                    li {
+                        padding: 6px 0;
+                        position: relative;
+                        padding-left: 20px;
+
+                        &::before {
+                            content: "•";
+                            color: $primary-blue;
+                            font-weight: bold;
+                            position: absolute;
+                            left: 0;
+                        }
+                    }
+                }
+            }
+
+            .achievements-section ul li::before {
+                content: "✓";
+                color: $success-color;
+            }
+
+            .challenges-section ul li::before {
+                content: "⚠";
+                color: $warning-color;
+            }
+        }
+
+        .analysis-list,
+        .solutions-list {
+            ul {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+
+                li {
+                    padding: 8px 0;
+                    position: relative;
+                    padding-left: 24px;
+
+                    &::before {
+                        content: "•";
+                        color: $primary-blue;
+                        font-weight: bold;
+                        position: absolute;
+                        left: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    .cta-section {
+        padding: 80px 0;
+        background: $vietnam-red;
+
+        .cta-card {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            border: none;
+            background: #fff;
+            border-radius: 16px;
+            padding: 48px;
+
+            .cta-actions {
+                margin-top: 32px;
+                display: flex;
+                gap: 16px;
+                justify-content: center;
+                flex-wrap: wrap;
+
+                .btn-primary,
+                .btn-secondary {
+                    padding: 12px 24px;
+                    border-radius: 8px;
+                    font-weight: 600;
+                    font-size: 20px;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    border: none;
+                }
+
+                .btn-primary {
+                    background: $vietnam-red;
+                    color: #fff;
+
+                    &:hover {
+                        background: darken($vietnam-red, 10%);
+                        transform: translateY(-2px);
+                    }
+                }
+
+                .btn-secondary {
+                    background: transparent;
+                    color: $vietnam-red;
+                    border: 2px solid $vietnam-red;
+
+                    &:hover {
+                        background: $vietnam-red;
+                        color: #fff;
+                        transform: translateY(-2px);
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .vietnam-connection-page {
+        .hero-section {
+            padding: 60px 0;
+
+            .hero-content {
+                .hero-title {
+                    font-size: 40px;
+                }
+
+                .hero-description {
+                    font-size: 20px;
+                }
+            }
+        }
+
+        .vietnam-context-section,
+        .marx-lenin-application-section,
+        .specific-solutions-section {
+            padding: 60px 0;
+        }
+
+        .context-card,
+        .application-card,
+        .solution-card {
+            .context-image,
+            .application-image,
+            .solution-image {
+                height: 250px;
+            }
+        }
+
+        .cta-section {
+            padding: 60px 0;
+
+            .cta-card {
+                padding: 32px 24px;
+
+                .cta-actions {
+                    flex-direction: column;
+                    align-items: center;
+
+                    .btn-primary,
+                    .btn-secondary {
+                        width: 100%;
+                        max-width: 300px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Animations */
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}

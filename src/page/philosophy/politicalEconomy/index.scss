@@ -1,0 +1,156 @@
+.philosophy-page {
+    padding: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    .page-header {
+        text-align: center;
+        margin-bottom: 32px;
+        padding: 32px;
+        background: linear-gradient(135deg, #4caf50 0%, #8bc34a 100%);
+        border-radius: 16px;
+        color: white;
+
+        .page-title {
+            color: white !important;
+            margin-bottom: 16px;
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        .page-description {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 0;
+        }
+    }
+
+    .content-card {
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+        .ant-card-head {
+            background: #f8f9fa;
+            border-radius: 12px 12px 0 0;
+        }
+    }
+
+    .materials-list {
+        .material-item {
+            margin-bottom: 16px;
+            border-radius: 8px;
+            border: 1px solid #e8f5e8;
+            transition: all 0.3s ease;
+
+            &:hover {
+                box-shadow: 0 4px 12px rgba(76, 175, 80, 0.15);
+                transform: translateY(-2px);
+            }
+
+            .material-header {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                margin-bottom: 8px;
+
+                .ant-typography {
+                    margin: 0;
+                    flex: 1;
+                }
+            }
+        }
+    }
+
+    .concepts-card {
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        margin-bottom: 24px;
+
+        .concepts-list {
+            .concept-item {
+                margin-bottom: 16px;
+                padding: 12px;
+                border: 1px solid #e8f5e8;
+                border-radius: 8px;
+                transition: all 0.3s ease;
+
+                &:hover {
+                    border-color: #4caf50;
+                    background-color: #f8f9fa;
+                }
+
+                .concept-tag {
+                    font-size: 14px;
+                    padding: 4px 12px;
+                    border-radius: 20px;
+                    margin-bottom: 8px;
+                    display: inline-block;
+                }
+
+                .concept-definition {
+                    margin: 0;
+                    font-size: 13px;
+                    line-height: 1.5;
+                    color: #666;
+                    font-style: italic;
+                }
+            }
+        }
+    }
+
+    .progress-card {
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+        .progress-stats {
+            .stat-item {
+                display: flex;
+                justify-content: space-between;
+                margin-bottom: 12px;
+                padding: 8px 0;
+                border-bottom: 1px solid #f0f0f0;
+
+                &:last-child {
+                    border-bottom: none;
+                }
+            }
+        }
+
+        .continue-btn {
+            margin-top: 16px;
+            height: 40px;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+    }
+
+    // Responsive design
+    @media (max-width: 768px) {
+        padding: 16px;
+
+        .page-header {
+            padding: 24px 16px;
+            margin-bottom: 24px;
+
+            .page-title {
+                font-size: 28px;
+            }
+
+            .page-description {
+                font-size: 16px;
+            }
+        }
+
+        .material-item {
+            .material-header {
+                flex-direction: column;
+                align-items: flex-start;
+
+                .ant-tag {
+                    margin-top: 8px;
+                }
+            }
+        }
+    }
+}

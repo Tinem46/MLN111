@@ -1,0 +1,506 @@
+/* ===== INTERNATIONAL EXAMPLES PAGE ===== */
+$primary-blue: #1976d2;
+$secondary-blue: #42a5f5;
+$accent-green: #4caf50;
+$hero-bg: #1a237e;
+$hero-sep: #283593;
+$muted: #a9b0b6;
+$text-dark: #1e1f21;
+$text-mid: #484848;
+$success-color: #4caf50;
+$warning-color: #ff9800;
+$error-color: #f44336;
+
+.international-examples-page {
+    .hero-section {
+        position: relative;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        color: #fff;
+        text-align: center;
+
+        .hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 1;
+
+            .hero-image {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    animation: zoomIn 18s ease-in-out infinite;
+                }
+
+                .hero-overlay {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: linear-gradient(135deg, rgba(26, 35, 126, 0.8) 0%, rgba(40, 53, 147, 0.9) 100%);
+                    z-index: 2;
+                }
+            }
+
+            .world-map-container {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                z-index: 3;
+                pointer-events: none;
+
+                .world-map {
+                    position: relative;
+                    width: 100%;
+                    height: 100%;
+
+                    .country-marker {
+                        position: absolute;
+                        animation: pulse 3s ease-in-out infinite;
+
+                        .marker-dot {
+                            width: 12px;
+                            height: 12px;
+                            background: #ff6b6b;
+                            border-radius: 50%;
+                            box-shadow: 0 0 0 4px rgba(255, 107, 107, 0.3);
+                            animation: pulse 2s ease-in-out infinite;
+                        }
+
+                        .marker-label {
+                            position: absolute;
+                            top: 20px;
+                            left: 50%;
+                            transform: translateX(-50%);
+                            background: rgba(0, 0, 0, 0.7);
+                            color: white;
+                            padding: 4px 8px;
+                            border-radius: 4px;
+                            font-size: 12px;
+                            font-weight: 600;
+                            white-space: nowrap;
+                        }
+
+                        &.marker-1 {
+                            top: 25%;
+                            left: 45%;
+                            animation-delay: 0s;
+                        }
+
+                        &.marker-2 {
+                            top: 30%;
+                            right: 20%;
+                            animation-delay: 1s;
+                        }
+
+                        &.marker-3 {
+                            bottom: 40%;
+                            left: 15%;
+                            animation-delay: 2s;
+                        }
+
+                        &.marker-4 {
+                            top: 20%;
+                            left: 50%;
+                            animation-delay: 3s;
+                        }
+
+                        &.marker-5 {
+                            top: 70%;
+                            right: 20%;
+                            animation-delay: 4s;
+                        }
+                    }
+                }
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 4;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+
+            .hero-title {
+                color: #fff;
+                font-size: 56px;
+                font-weight: 700;
+                margin-bottom: 32px;
+                line-height: 1.2;
+                text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+                animation: slideInUp 1s ease-out;
+            }
+
+            .hero-description {
+                color: #e3f2fd;
+                font-size: 20px;
+                line-height: 1.6;
+                max-width: 900px;
+                margin: 0 auto;
+                text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+                animation: slideInUp 1s ease-out 0.3s both;
+            }
+        }
+    }
+
+    .examples-section,
+    .marx-lenin-analysis-section {
+        padding: 80px 0;
+        background: #f8f9fa;
+
+        .section-title {
+            text-align: center;
+            color: $text-dark;
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .section-intro {
+            text-align: center;
+            color: $text-mid;
+            font-size: 18px;
+            max-width: 800px;
+            margin: 0 auto 48px;
+            line-height: 1.6;
+        }
+    }
+
+    .example-card {
+        height: 100%;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        overflow: hidden;
+
+        &:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        .example-image {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.3s ease;
+            }
+
+            .image-overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: linear-gradient(135deg, rgba(25, 118, 210, 0.8), rgba(66, 165, 245, 0.8));
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                opacity: 0;
+                transition: opacity 0.3s ease;
+
+                .overlay-icon {
+                    font-size: 48px;
+                    color: white;
+                }
+            }
+
+            &:hover {
+                img {
+                    transform: scale(1.1);
+                }
+
+                .image-overlay {
+                    opacity: 1;
+                }
+            }
+        }
+
+        .example-header {
+            margin-bottom: 16px;
+            padding: 0 16px;
+
+            .country-info {
+               
+                .country-name {
+                    padding-top: 20px;
+                    color: $primary-blue;
+                    font-weight: 700;
+                    font-size: 24px;
+                    text-transform: uppercase;
+                    letter-spacing: 1px;
+                    margin-bottom: 8px;
+                    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+                }
+            }
+        }
+
+        .example-description {
+            color: $text-mid;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .achievements-section,
+        .challenges-section {
+            margin-top: 16px;
+
+            .achievements-list,
+            .challenges-list {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+
+                li {
+                    padding: 6px 0;
+                    position: relative;
+                    padding-left: 20px;
+
+                    &::before {
+                        content: "✓";
+                        color: $success-color;
+                        font-weight: bold;
+                        position: absolute;
+                        left: 0;
+                    }
+                }
+            }
+
+            .challenges-list li::before {
+                content: "⚠";
+                color: $warning-color;
+            }
+        }
+    }
+
+    .analysis-card {
+        height: 100%;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        overflow: hidden;
+
+        &:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        .analysis-image {
+            position: relative;
+            height: 180px;
+            overflow: hidden;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.3s ease;
+            }
+
+            .analysis-overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: linear-gradient(135deg, rgba(25, 118, 210, 0.8), rgba(66, 165, 245, 0.8));
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                opacity: 0;
+                transition: opacity 0.3s ease;
+
+                .analysis-icon {
+                    font-size: 40px;
+                    color: white;
+                }
+            }
+
+            &:hover {
+                img {
+                    transform: scale(1.1);
+                }
+
+                .analysis-overlay {
+                    opacity: 1;
+                }
+            }
+        }
+
+        .examples-list {
+            ul {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+
+                li {
+                    padding: 8px 0;
+                    position: relative;
+                    padding-left: 24px;
+
+                    &::before {
+                        content: "•";
+                        color: $primary-blue;
+                        font-weight: bold;
+                        position: absolute;
+                        left: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    .lessons-section {
+        padding: 80px 0;
+        background: $primary-blue;
+
+        .lessons-card {
+            max-width: 1200px;
+            margin: 0 auto;
+            border: none;
+            background: #fff;
+            border-radius: 16px;
+            padding: 48px;
+
+            .lesson-item {
+                text-align: center;
+                padding: 24px;
+
+                .lesson-image {
+                    position: relative;
+                    height: 150px;
+                    overflow: hidden;
+                    border-radius: 12px;
+                    margin-bottom: 20px;
+
+                    img {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        transition: transform 0.3s ease;
+                    }
+
+                    .lesson-overlay {
+                        position: absolute;
+                        top: 0;
+                        left: 0;
+                        right: 0;
+                        bottom: 0;
+                        background: linear-gradient(135deg, rgba(25, 118, 210, 0.8), rgba(66, 165, 245, 0.8));
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        opacity: 0;
+                        transition: opacity 0.3s ease;
+
+                        .anticon {
+                            font-size: 32px;
+                            color: white;
+                        }
+                    }
+
+                    &:hover {
+                        img {
+                            transform: scale(1.1);
+                        }
+
+                        .lesson-overlay {
+                            opacity: 1;
+                        }
+                    }
+                }
+
+                h4 {
+                    color: $primary-blue;
+                    margin-bottom: 16px;
+                }
+
+                p {
+                    color: $text-mid;
+                    line-height: 1.6;
+                }
+            }
+        }
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .international-examples-page {
+        .hero-section {
+            padding: 60px 0;
+
+            .hero-content {
+                .hero-title {
+                    font-size: 36px;
+                }
+
+                .hero-description {
+                    font-size: 16px;
+                }
+            }
+        }
+
+        .examples-section,
+        .marx-lenin-analysis-section {
+            padding: 60px 0;
+        }
+
+        .lessons-section {
+            padding: 60px 0;
+
+            .lessons-card {
+                padding: 32px 24px;
+            }
+        }
+
+        .example-card {
+            .example-image {
+                height: 150px;
+            }
+
+            .example-header {
+                text-align: center;
+                padding: 0 12px;
+
+                .country-info {
+                    .country-name {
+                        font-size: 20px;
+                    }
+                }
+            }
+        }
+
+        .analysis-card {
+            .analysis-image {
+                height: 120px;
+            }
+        }
+
+        .lesson-item {
+            .lesson-image {
+                height: 120px;
+            }
+        }
+    }
+}
