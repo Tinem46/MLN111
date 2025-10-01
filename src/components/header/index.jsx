@@ -45,7 +45,7 @@ const Header = () => {
               <li onClick={() => navigate("/international-examples")}>VÍ DỤ QUỐC TẾ</li>
               <li onClick={() => navigate("/solutions")}>GIẢI PHÁP TỪNG GÓC ĐỘ</li>
               <li onClick={() => navigate("/vietnam-connection")}>LIÊN HỆ VIỆT NAM</li>
-              <li onClick={() => navigate("/about")}>VỀ CHÚNG TÔI</li>
+              {/* <li onClick={() => navigate("/about")}>VỀ CHÚNG TÔI</li> */}
               <li className="philosophy-court-item">
                 <a
                   href="https://mln111-5.vercel.app/"
